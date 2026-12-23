@@ -1,0 +1,189 @@
+{
+  "name": "B.Sc. Computer Science, semester 3 (made-up practice data)",
+  "students": [
+    {
+      "roll_no": "R01",
+      "name": "Aarav Mehta",
+      "marks": {
+        "DS": 88,
+        "DB": 92,
+        "OS": 79,
+        "DM": 95
+      }
+    },
+    {
+      "roll_no": "R02",
+      "name": "Diya Nair",
+      "marks": {
+        "DS": 98,
+        "DB": 95,
+        "OS": 91,
+        "DM": 97
+      }
+    },
+    {
+      "roll_no": "R03",
+      "name": "Kabir Joshi",
+      "marks": {
+        "DS": 45,
+        "DB": 52,
+        "OS": 61,
+        "DM": 48
+      }
+    },
+    {
+      "roll_no": "R04",
+      "name": "Ananya Rao",
+      "marks": {
+        "DS": 72,
+        "DB": 68,
+        "OS": 85
+      }
+    },
+    {
+      "roll_no": "R05",
+      "name": "Vihaan Gupta",
+      "marks": {
+        "DS": 35,
+        "DB": 41,
+        "OS": 38,
+        "DM": 44
+      }
+    },
+    {
+      "roll_no": "R06",
+      "name": "Ishita Banerjee",
+      "marks": {
+        "DS": 81,
+        "DB": 77,
+        "OS": 88,
+        "DM": 90
+      }
+    },
+    {
+      "roll_no": "R07",
+      "name": "Rohan Das",
+      "marks": {
+        "DS": 66,
+        "OS": 59,
+        "DM": 71
+      }
+    },
+    {
+      "roll_no": "R08",
+      "name": "Sara Thomas",
+      "marks": {
+        "DS": 90,
+        "DB": 89,
+        "OS": 92
+      }
+    },
+    {
+      "roll_no": "R09",
+      "name": "Arjun Pillai",
+      "marks": {
+        "DS": 58,
+        "DB": 63,
+        "OS": 55,
+        "DM": 49
+      }
+    },
+    {
+      "roll_no": "R10",
+      "name": "Meera Iyer",
+      "marks": {
+        "DS": 79.5,
+        "DB": 84,
+        "OS": 76,
+        "DM": 80
+      }
+    },
+    {
+      "roll_no": "R11",
+      "name": "Kunal Shah",
+      "marks": {
+        "DS": 40,
+        "DB": 42,
+        "OS": 45,
+        "DM": 39
+      }
+    },
+    {
+      "roll_no": "R12",
+      "name": "Zoya Khan",
+      "marks": {}
+    }
+  ],
+  "courses": [
+    {
+      "code": "DS",
+      "title": "Data Structures",
+      "roll_nos": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12"
+      ]
+    },
+    {
+      "code": "DB",
+      "title": "Databases",
+      "roll_nos": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12"
+      ]
+    },
+    {
+      "code": "OS",
+      "title": "Operating Systems",
+      "roll_nos": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12"
+      ]
+    },
+    {
+      "code": "DM",
+      "title": "Discrete Mathematics",
+      "roll_nos": [
+        "R01",
+        "R02",
+        "R03",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10",
+        "R11",
+        "R12"
+      ]
+    }
+  ]
+}
